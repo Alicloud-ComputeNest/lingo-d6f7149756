@@ -1,0 +1,94 @@
+{
+  "question": {
+    "id": 1,
+    "title": "如何优化React应用的性能？",
+    "content": "我在开发一个大型React应用时遇到了性能问题。当组件树变得复杂时，页面渲染速度明显下降。我已经尝试过使用React.memo，但效果不明显。请问还有哪些有效的优化方法？",
+    "author": {
+      "id": 101,
+      "name": "张三",
+      "avatar": "https://api.dicebear.com/6.x/initials/svg?seed=张三",
+      "reputation": 1280
+    },
+    "tags": ["React", "性能优化", "前端"],
+    "createdAt": "2023-05-15T10:30:00Z",
+    "views": 1245,
+    "votes": 42,
+    "answersCount": 8,
+    "isResolved": true
+  },
+  "answers": [
+    {
+      "id": 101,
+      "content": "React性能优化可以从多个方面入手：\n\n1. **使用React.memo** - 防止不必要的组件重新渲染\n2. **使用useMemo/useCallback** - 缓存计算结果和回调函数\n3. **代码分割** - 使用React.lazy和Suspense按需加载\n4. **虚拟滚动** - 处理大量列表数据\n5. **避免内联对象和函数** - 在渲染函数外定义\n\n建议先用React DevTools Profiler分析瓶颈，然后针对性优化。",
+      "author": {
+        "id": 201,
+        "name": "李四",
+        "avatar": "https://api.dicebear.com/6.x/initials/svg?seed=李四",
+        "reputation": 3420
+      },
+      "createdAt": "2023-05-15T12:15:00Z",
+      "votes": 28,
+      "isAccepted": true
+    },
+    {
+      "id": 102,
+      "content": "除了上述方法，还可以考虑：\n\n- 使用shouldComponentUpdate（类组件）或React.memo（函数组件）\n- 减少不必要的状态更新\n- 使用useTransition处理紧急和非紧急更新\n- 启用React的严格模式以发现潜在问题\n- 考虑使用状态管理库如Redux Toolkit或Zustand\n\n最重要的是先测量再优化，避免过早优化。",
+      "author": {
+        "id": 202,
+        "name": "王五",
+        "avatar": "https://api.dicebear.com/6.x/initials/svg?seed=王五",
+        "reputation": 1890
+      },
+      "createdAt": "2023-05-15T14:22:00Z",
+      "votes": 15,
+      "isAccepted": false
+    },
+    {
+      "id": 103,
+      "content": "我想补充一点关于Bundle优化的方法：\n\n1. Tree shaking - 移除未使用的代码\n2. Code splitting - 分割代码块\n3. 使用更小的替代库（如day.js替代moment.js）\n4. 压缩和gzip/brotli压缩\n5. 预加载关键资源\n\n可以使用webpack-bundle-analyzer分析打包结果。",
+      "author": {
+        "id": 203,
+        "name": "赵六",
+        "avatar": "https://api.dicebear.com/6.x/initials/svg?seed=赵六",
+        "reputation": 960
+      },
+      "createdAt": "2023-05-16T09:45:00Z",
+      "votes": 9,
+      "isAccepted": false
+    }
+  ],
+  "relatedQuestions": [
+    {
+      "id": 2,
+      "title": "React Hooks最佳实践有哪些？",
+      "author": "陈七",
+      "votes": 56,
+      "answersCount": 12,
+      "views": 2100
+    },
+    {
+      "id": 3,
+      "title": "如何处理React中的状态管理？",
+      "author": "周八",
+      "votes": 34,
+      "answersCount": 7,
+      "views": 1560
+    },
+    {
+      "id": 4,
+      "title": "React Server Components是什么？",
+      "author": "吴九",
+      "votes": 28,
+      "answersCount": 5,
+      "views": 980
+    },
+    {
+      "id": 5,
+      "title": "React 18的新特性详解",
+      "author": "郑十",
+      "votes": 42,
+      "answersCount": 9,
+      "views": 1870
+    }
+  ]
+}
